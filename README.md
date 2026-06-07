@@ -56,87 +56,26 @@
 
 下面为软件的功能与界面截图预览：
 
-<div align="center">
-
-[![主界面](images/thumbs/8eb32d9bly1id9js08zg2j20x80m2ac5.jpg)](images/8eb32d9bly1id9js08zg2j20x80m2ac5.jpg)
-
-**主界面：** 软件主导航与常用功能入口。
-
-[![视频解析示例](images/thumbs/8eb32d9bly1idlfo25m4uj21yq1a2kjl.jpg)](images/8eb32d9bly1idlfo25m4uj21yq1a2kjl.jpg)
-
-**视频解析：** 支持粘贴链接解析并下载（对 B 站支持良好）。
-
-[![视频解析方案图](images/thumbs/8eb32d9bly1idlfpjzfmxj22bg1j4qv6.jpg)](images/8eb32d9bly1idlfpjzfmxj22bg1j4qv6.jpg)
-
-**解析方案说明图。**
-
-[![吱一声功能](images/thumbs/8eb32d9bly1idovavxv17j21wy184hdt.jpg)](images/8eb32d9bly1idovavxv17j21wy184hdt.jpg)
-
-**吱一声：** 定期发消息/邮件检测对方是否在线。
-
-[![吱一声界面2](images/thumbs/8eb32d9bly1idovbh4zqvj21v018akjl.jpg)](images/8eb32d9bly1idovbh4zqvj21v018akjl.jpg)
-
-**吱一声界面示例。**
-
-[![摸鱼伪装](images/thumbs/8eb32d9bly1idovbrlnebj21v218me81.jpg)](images/8eb32d9bly1idovbrlnebj21v218me81.jpg)
-
-**上班摸鱼（伪装升级）：** 屏幕伪装示例（请合理使用）。
-
-[![打开任何来源](images/thumbs/8eb32d9bly1idgfi94gncj221q1eq1ky.jpg)](images/8eb32d9bly1idgfi94gncj221q1eq1ky.jpg)
-
-**打开任何来源：** 解决来源限制与自签名相关操作。
-
-[![启动台功能](images/thumbs/8eb32d9bly1idgfjq2l4uj220g1d0qv5.jpg)](images/8eb32d9bly1idgfjq2l4uj220g1d0qv5.jpg)
-
-**启动台增强：** 快速查找本地 App 与调整隐藏延迟。
-
-[![图床/图压](images/thumbs/8eb32d9bly1idgfklaguij21zs1dykjl.jpg)](images/8eb32d9bly1idgfklaguij21zs1dykjl.jpg)
-
-**图床 / 图压：** 一键上传与压缩图片。
-
-[![短链接功能](images/thumbs/8eb32d9bly1idgflcluexj220u1d4qv5.jpg)](images/8eb32d9bly1idgflcluexj220u1d4qv5.jpg)
-
-**短链接：** 将长链接一键缩短复制分享。
-
-[![暗号功能](images/thumbs/8eb32d9bly1idgflz1w7cj220w1dmnpd.jpg)](images/8eb32d9bly1idgflz1w7cj220w1dmnpd.jpg)
-
-**暗号功能（内部）：** 支持多种加密/解密方式（内部人专享）。
-
-[![程序坞单应用模式](images/thumbs/8eb32d9bly1idgfp2j3ttj22001cinpd.jpg)](images/8eb32d9bly1idgfp2j3ttj22001cinpd.jpg)
-
-**程序坞：** 单应用模式展示。
-
-[![视频下载界面](images/thumbs/8eb32d9bly1idgfpn5fvej21z01ewhdt.jpg)](images/8eb32d9bly1idgfpn5fvej21z01ewhdt.jpg)
-
-**视频下载：** 下载设置与格式选择界面。
-
-[![系统信息](images/thumbs/8eb32d9bly1idgfqxm6h3j222y1d4qv5.jpg)](images/8eb32d9bly1idgfqxm6h3j222y1d4qv5.jpg)
-
-**系统信息：** 一键查看并分享电脑配置信息。
-
-[![高级工具](images/thumbs/8eb32d9bly1idgfrcjlfxj223m1ewhdt.jpg)](images/8eb32d9bly1idgfrcjlfxj223m1ewhdt.jpg)
-
-**高级工具：** 系统级隐藏功能与更多设置。
-
-[![悬浮窗示例](images/thumbs/8eb32d9bly1idgfsg50s8j22ck1bkqv5.jpg)](images/8eb32d9bly1idgfsg50s8j22ck1bkqv5.jpg)
-
-**悬浮窗：** 实时监控内存/CPU/网速等。
-
-[![磁盘工具](images/thumbs/8eb32d9bly1idgftb0ccnj21za1csb29.jpg)](images/8eb32d9bly1idgftb0ccnj21za1csb29.jpg)
-
-**磁盘工具：** 可视化磁盘占用与清理建议（谨慎使用）。
-
-[![会员激活](images/thumbs/8eb32d9bly1idgfu2ldnvj220k1duqv5.jpg)](images/8eb32d9bly1idgfu2ldnvj220k1duqv5.jpg)
-
-**会员激活：** 输入激活码与管理授权设备。
-
-[![关于与赞赏](images/thumbs/8eb32d9bly1idgfugzjp0j22361e8u0x.jpg)](images/8eb32d9bly1idgfugzjp0j22361e8u0x.jpg)
-
-**关于与赞赏：** 开发者信息与赞助入口。
-
-[![更多截图](images/thumbs/8eb32d9bly1idgfuozqbij22061e0e81.jpg)](images/8eb32d9bly1idgfuozqbij22061e0e81.jpg)
-
-**额外截图集。**
-
-</div>
+![主界面](images/8eb32d9bly1id9js08zg2j20x80m2ac5.jpg)
+![视频解析示例](images/8eb32d9bly1idlfo25m4uj21yq1a2kjl.jpg)
+![视频解析方案图](images/8eb32d9bly1idlfpjzfmxj22bg1j4qv6.jpg)
+![吱一声功能](images/8eb32d9bly1idovavxv17j21wy184hdt.jpg)
+![吱一声界面2](images/8eb32d9bly1idovbh4zqvj21v018akjl.jpg)
+![摸鱼伪装](images/8eb32d9bly1idovbrlnebj21v218me81.jpg)
+![打开任何来源](images/8eb32d9bly1idgfi94gncj221q1eq1ky.jpg)
+![启动台功能](images/8eb32d9bly1idgfjq2l4uj220g1d0qv5.jpg)
+![启动台功能2](images/8eb32d9bly1idgfkaqc1ej22121e8npd.jpg)
+![图床/图压](images/8eb32d9bly1idgfklaguij21zs1dykjl.jpg)
+![短链接功能](images/8eb32d9bly1idgflcluexj220u1d4qv5.jpg)
+![暗号功能](images/8eb32d9bly1idgflz1w7cj220w1dmnpd.jpg)
+![程序坞单应用模式](images/8eb32d9bly1idgfp2j3ttj22001cinpd.jpg)
+![视频下载界面](images/8eb32d9bly1idgfpn5fvej21z01ewhdt.jpg)
+![系统信息](images/8eb32d9bly1idgfqxm6h3j222y1d4qv5.jpg)
+![高级工具](images/8eb32d9bly1idgfrcjlfxj223m1ewhdt.jpg)
+![更多高级工具](images/8eb32d9bly1idgfrqpdfoj222g1cwhdt.jpg)
+![悬浮窗示例](images/8eb32d9bly1idgfsg50s8j22ck1bkqv5.jpg)
+![磁盘工具](images/8eb32d9bly1idgftb0ccnj21za1csb29.jpg)
+![会员激活](images/8eb32d9bly1idgfu2ldnvj220k1duqv5.jpg)
+![关于与赞赏](images/8eb32d9bly1idgfugzjp0j22361e8u0x.jpg)
+![更多截图](images/8eb32d9bly1idgfuozqbij22061e0e81.jpg)
 
